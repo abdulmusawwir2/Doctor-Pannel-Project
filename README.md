@@ -1,4 +1,4 @@
-# Doctor Panel Project
+# MediConnect-  Doctor Panel Project
 
 A comprehensive doctor appointment panel allowing patients to book appointments, doctors to manage schedules, and administrators to oversee the system. This full-stack application is divided into three parts:
 
